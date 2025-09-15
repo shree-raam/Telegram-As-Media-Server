@@ -1,0 +1,192 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+backupFiles/
+myenv/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+client/
+tizen player/
+
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# celery beat schedule file
+celerybeat-schedule
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# Project specific
+*.session
+*.session-journal
+cache/
+downloads/
+tmp/
+temp/
+*.mkv
+*.mp4
+*.avi
+*.mov
+downloaded_episodes.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.github/
+
+# OS
+.DS_Store
+Thumbs.db
+
+.env
+
+
+Bot.py
+avplay_buffering_test.html
+avplay_streaming_player.html
+CHUNKED_IMPLEMENTATION.md
+custom_smart_tv_player.html
+custom_video_player.html
+diagnose_file.py
+EXTERNAL_CRON_SETUP.md
+hls_test.html
+hls_tizen_test.html
+install_ffmpeg.py
+memory_safe_verification.py
+proxy_interface.html
+README_Modular.md
+README_PROXY.md
+setup_external_cron.py
+simple_upload_test.py
+start_proxy.bat
+start_server.bat
+test_chunks.py
+test_headers.py
+test_hls.py
+test_memory_safe_upload.py
+test_pixeldrain.py
+test_streaming.py
+THRESHOLD_UPDATE.md
+tizen4_compatible_player.html
+memory_safe_verification_report.md
+backup-keep-alive.yml
+verify_memory_safe.py
+audit_database.py
+cleanup_local_files.py
+compare_data.py
+debug_tv_behavior.py
+GIST_SETUP_GUIDE.md
+setup_gist.py
+test_gist_only.py
+test_gist_setup.py
+test_gist.py
+test_gist_primary.py
+test_httpx.py
+test_simple_gist.py
+test_tv_endpoint.py
+optimize_server.py
+imghdr_polyfill.py
+mobile_client.html
+github_gist_manager.py

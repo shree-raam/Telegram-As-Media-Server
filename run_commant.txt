@@ -1,0 +1,6 @@
+
+
+./myenv/Scripts/Activate.ps1
+
+
+python proxy_server.py
